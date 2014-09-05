@@ -1,4 +1,4 @@
-# Solutions with CAF
+# Projects using CAF
 
 You are using CAF? Let us know and add your project below.
 
