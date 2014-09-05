@@ -4,4 +4,4 @@ Welcome to the wiki of the C++ Actor Framework!
  * User Manual ([PDF](http://actor-framework.github.io/actor-framework/manual/manual.pdf), [HTML](http://actor-framework.github.io/actor-framework/manual/index.html))
  * [Full Doxygen documentation](http://actor-framework.github.io/actor-framework/)
 
-* [[Solutions with CAF]]
+* [[Projects using CAF]]
