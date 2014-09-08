@@ -1,4 +1,3 @@
-# Get Libcaf
 ### Get the Sources
 Libcaf uses git submodules, so as usual `git clone` is enough if you want to use the library only.
 
