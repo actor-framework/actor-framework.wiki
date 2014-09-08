@@ -1,8 +1,6 @@
 # Configure options
 The configure script has a lot of options which help you to customize your build. This is the list of all configure options. To print all available options to your terminal use `./configure --help`.
 
-# under construction
-
 ###Build Options
 * `--generator=GENERATOR` set CMake generator
 * `--build-type=TYPE` set CMake build type (Default: `RelWithDebInfo`)
@@ -21,11 +19,34 @@ The configure script has a lot of options which help you to customize your build
 * `--more-clang-warnings` enables most of Clang's warning flags
 
 ###Installation Directories
+* `--preix=PREFIX` installation directory (Default: `/usr/local`)
 
 ###Optional Features
+* `--enable-perftools` build with Google perftools
 
 ###Disable Freatures
+* `--no-memory-management` build without memory management
+* `--no-examples` build without examples
+* `--no-qt-examples` build without Qt examples
+* `--no-protobuf-examples` build without Google Protobuf examples
+* `--no-curl-examples` build without libcurl examples
+* `--no-unit-tests` build without unit tests
+* `--no-opencl` build without opencl
+* `--no-nexus` build without nexus
+* `--no-shell` build without shell
+* `--no-benchmarks` build without benchmarks
+* `--no-probe` build without probe
+* `--no-probe-event` build without probe-event
 
 ###Debugging
+* `--with-runtime-checks` build with requirement checks at runtime
+* `--with-log-level=LVL` build with debugging output
+ * `ERROR`
+ * `WARNING`
+ * `INFO`
+ * `DEBUG`
+ * `TRACE`
 
 ###Benchmark Suite Options
+* `--with-scalac=FILE` path to scalac executable
+* `--with-erlc=FILE` path to erlc executable
