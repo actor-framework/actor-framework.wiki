@@ -18,7 +18,8 @@ To get all submodules initialized on clone just use:
 * `git clone --recursive git@github.com:actor-framework/actor-framework.git`
 
 ### Build
-If you don't want to use specific extensions you can simply delete the folder or specify with `./configure`, which don't have to be built. We recommend to keep `unit_testing`, `libcaf_core` and `libcaf_io`. 
+If you don't want to use specific extensions you can simply delete the folder or specify with `./configure`, which don't have to be built. We recommend to keep `unit_testing`, `libcaf_core` and `libcaf_io`.
+A summary of all configure options is available [here](https://github.com/actor-framework/actor-framework/wiki/Configure-options).
 * `./configure`
 * `make`
 * `make test` (optional but recommended)
