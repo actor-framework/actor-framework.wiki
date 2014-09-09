@@ -26,4 +26,4 @@ You need to start [[Nexus|Nexus]] before you start the application.
 * `./your_app --caf-nexus-host=<nexus-ip> --caf-nexus-port=<nexus-port>`
 
 ### Bug report
-Please report bugs and suggestions in CAFs [issue tracker](https://github.com/actor-framework/actor-framework/issues).
+Please report bugs and suggestions in CAF's [issue tracker](https://github.com/actor-framework/actor-framework/issues).
