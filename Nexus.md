@@ -18,4 +18,4 @@ The nexus is quite easy to start:
 
 *Note: Before you start your Probes, you need to start the Nexus.*
 ### Bug report
-Please report bugs and suggestions in CAFs [issue tracker](https://github.com/actor-framework/actor-framework/issues).
+Please report bugs and suggestions in CAF's [issue tracker](https://github.com/actor-framework/actor-framework/issues).
