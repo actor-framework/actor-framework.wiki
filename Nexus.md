@@ -1,4 +1,4 @@
-Nexus is a part of Libcafs [[Debugging Tools|Debugging Tools]]. It's the middle man between Probe and Frontends (e.g. [[Cash|Cash]]). It stores and forwards information it receives from Probes.
+Nexus is a part of CAFs [[Debugging Tools|Debugging Tools]]. It's the middle man between Probe and Frontends (e.g. [[Cash|Cash]]). It stores and forwards information it receives from Probes.
 
 * [[Get Sources & Install | Nexus#get-sources--install]]
 * [[Start Nexus | Nexus#start-nexus]]
@@ -18,4 +18,4 @@ The nexus is quite easy to start:
 
 *Note: Before you start your Probes, you need to start the Nexus.*
 ### Bug report
-Please report bugs and suggestions in libcafs [issues](https://github.com/actor-framework/actor-framework/issues) with a **@nexus** tag.
+Please report bugs and suggestions in CAFs [issue tracker](https://github.com/actor-framework/actor-framework/issues).
