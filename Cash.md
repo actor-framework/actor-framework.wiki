@@ -85,4 +85,4 @@ Example session commands are queued in session.txt. You can run this script with
 Note: *Right now you need to end your script with the command `quit`. If you don't your script won't terminate.*
 
 ### Bug report
-Please report bugs and suggestions in CAFs [issue tracker](https://github.com/actor-framework/actor-framework/issues).
+Please report bugs and suggestions in CAF's [issue tracker](https://github.com/actor-framework/actor-framework/issues).
