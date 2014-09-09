@@ -13,4 +13,5 @@ Welcome to the wiki of the C++ Actor Framework!
 * [[Projects using CAF]]
 
 ### Bug report
-Please report bugs and suggestions in libcafs [issues](https://github.com/actor-framework/actor-framework/issues) with specific tags.
+
+Please report bugs and suggestions in CAF's [issue tracker](https://github.com/actor-framework/actor-framework/issues).
