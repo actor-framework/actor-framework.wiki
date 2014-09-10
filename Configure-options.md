@@ -1,7 +1,13 @@
-# Configure options
 The configure script has a lot of options which help you to customize your build. This is the list of all configure options. To print all available options to your terminal use `./configure --help`.
 
-###Build Options
+* [[Build Options| Configure options#build-options]]
+* [[Installation Directories | Configure options#installation-directories]]
+* [[Optional Features | Configure options#optional-features]]
+* [[Disable Features | Configure options#disable-features]]
+* [[Debugging | Configure options#debugging]]
+* [[Benchmark Suite Options | Configure options#benchmark-suite-options]]
+ 
+### Build Options
 * `--generator=GENERATOR` set CMake generator
 * `--build-type=TYPE` set CMake build type (Default: `RelWithDebInfo`)
  * `Debug` debugging flags enabled
@@ -18,13 +24,13 @@ The configure script has a lot of options which help you to customize your build
 * `--build-static-only` build as static library only
 * `--more-clang-warnings` enables most of Clang's warning flags
 
-###Installation Directories
+### Installation Directories
 * `--preix=PREFIX` installation directory (Default: `/usr/local`)
 
-###Optional Features
+### Optional Features
 * `--enable-perftools` build with Google perftools
 
-###Disable Freatures
+### Disable Features
 * `--no-memory-management` build without memory management
 * `--no-examples` build without examples
 * `--no-qt-examples` build without Qt examples
@@ -38,7 +44,7 @@ The configure script has a lot of options which help you to customize your build
 * `--no-probe` build without probe
 * `--no-probe-event` build without probe-event
 
-###Debugging
+### Debugging
 * `--with-runtime-checks` build with requirement checks at runtime
 * `--with-log-level=LVL` build with debugging output
  * `ERROR`
@@ -47,6 +53,6 @@ The configure script has a lot of options which help you to customize your build
  * `DEBUG`
  * `TRACE`
 
-###Benchmark Suite Options
+### Benchmark Suite Options
 * `--with-scalac=FILE` path to scalac executable
 * `--with-erlc=FILE` path to erlc executable
