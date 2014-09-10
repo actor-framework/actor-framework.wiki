@@ -9,7 +9,7 @@ Since Libcaf uses submodules a usual `git clone` is only enough if you want to u
 There are different ways to get the sources. If you want **all submodules and libraries** use:
 * `git clone --recursive https://github.com/actor-framework/actor-framework.git`
 
-For a custom build get libraries only first, `update` and `init` the submodules. That's quite easy:
+For a custom build get libraries only, `update` and `init` the submodules. That's quite easy:
 * `git submodule init <submodule-name>`
 * `git submodule update <submodule-name>`
 
