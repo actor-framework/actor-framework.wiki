@@ -10,7 +10,7 @@ There are different ways to get the sources. If you want **all submodules and li
 * `git clone --recursive https://github.com/actor-framework/actor-framework.git`
 
 For a custom build get libraries only first, `update` and `init` the submodules. That's quite easy:
-* `git submodule init <submodule-name>
+* `git submodule init <submodule-name>`
 * `git submodule update <submodule-name>`
 
 If you want to use the C++ Actor Shell you need to get [SASH](https://github.com/Neverlord/sash) which is a submodule of the shell:
