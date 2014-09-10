@@ -1,4 +1,4 @@
-Cash is a frontend of Libcafs [[Debugging Tools|Debugging Tools]]. It's a shell based on [libedit](http://thrysoee.dk/editline/) and [SASH](https://github.com/Neverlord/sash). 
+Cash is the frontend of Libcaf's [[Debugging Tools|Debugging Tools]]. It's a shell based on [libedit](http://thrysoee.dk/editline/) and [SASH](https://github.com/Neverlord/sash). 
 
 * [[Get Sources & Install| Cash#get-sources--install]]
 * [[Dependencies| Cash#dependencies]]
@@ -17,21 +17,27 @@ You can find a full tutorial to download and install Libcaf and features at [[Ge
 * `nexus`
 * `shell`
 
-In case you don't have these, have a look in [[Get Libcaf|Get Libcaf]]. 
+In case you don't have these, have a look at [[Get Libcaf|Get Libcaf]]. 
 
 ### Dependencies
 Please download and install:
 * [libedit](http://thrysoee.dk/editline/)
 
+Note: *Some Linux distributions are shipped with editline. To check if its already installed use:
+`ldconfig -p | grep -e libedit -e editline`*
+
 ### Concept
-When you start your application which is a [[Probe|Probe]], it can be identified by a node-id, which has this format: `parent-id@host-id` (e.g. `4234@afafafafafafafafafafafafafafafafafafafaf`). Before you start the shell you need to give the shell a IP and a port of a [[Nexus|Nexus]]. The shell connects to nexus and then you are located in global-mode. With the command `change-node <node-id>` you can switch into node-mode. The node-mode allows you to get information about Probes and interact with them.
+Your application is a [[Probe|Probe]] and can be identified by a node-id. This node-id has the following format: `parent-id@host-id` (e.g. `4234@afafafafafafafafafafafafafafafafafafafaf`).
+Before you start the shell you need to give it an IP and a port of the [[Nexus|Nexus]]. After successful connection the shell is in global-mode. With the command `change-node <node-id>` you can switch into node-mode. The node-mode allows you to get information about Probes and interact with them.
 
 ### Start Cash
-You need to start the [[Nexus|Nexus]] before you start the shell. When [[Nexus|Nexus]] is running start the shell with:
-* `./cash --caf-nexus-host=<nexus-ip> --caf-nexus-port=<nexus-port>`. 
+
+* `./cash --caf-nexus-host=<nexus-ip> --caf-nexus-port=<nexus-port>`
 
 For example we connect to a Nexus running on same device on port 8600:
 `./cash --caf-nexus-host=localhost --caf-nexus-port=8600`
+
+Note: *You need a running [[Nexus|Nexus]] before you can start the shell.*
 
 ### Commands Global
     quit
@@ -68,7 +74,8 @@ For example we connect to a Nexus running on same device on port 8600:
     $ quit
 
 ### Sending Messages
-When you changed on a Probe with `change-node` you can send messages to actors running on this probe. To do this, simply use the command `send <actor-id> <message>`. You can get actor-ids with the command `list-actors`.
+When you switched to a Probe with `change-node` you can send a message to actors running on this Probe.
+To do this, simply use the command `send <actor-id> <message>`. You can get actor-ids with the command `list-actors`.
 
 ### How to use Scripts
 Example session commands are queued in session.txt. You can run this script with `./cash --caf-nexus-host=localhost --caf-nexus-port=1337 < session.txt`. 
