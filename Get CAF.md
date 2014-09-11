@@ -21,7 +21,7 @@ Futhermore the shell needs [libedit](http://thrysoee.dk/editline/).
 
 ### Build
 If you don't want to use specific extensions you can simply delete the folder or specify with `./configure`, which don't have to be built. We recommend to keep `unit_testing`, `libcaf_core` and `libcaf_io`.
-A summary of all configure options is available [here](https://github.com/actor-framework/actor-framework/wiki/Configure-options).
+A summary of all [configure options](https://github.com/actor-framework/actor-framework/wiki/Configure-options) is available.
 * `./configure`
 * `make`
 * `make test` (optional but recommended)
