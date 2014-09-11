@@ -1,4 +1,4 @@
-* [[Get CAF]
+* [[Get CAF]]
   * [[Configure options]]
 * [[Debugging Tools]]
   * [[Probe]]
