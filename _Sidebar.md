@@ -2,7 +2,7 @@
 * [[Get CAF]]
   * [[Configure options]]
 * [[Debugging Tools]]
-  * [[Probe]]
+  * [[RIAC]]
   * [[Nexus]]
   * [[Cash]]
 * [Coding conventions](https://github.com/actor-framework/actor-framework/blob/master/HACKING.md)
