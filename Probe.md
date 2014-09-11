@@ -10,9 +10,9 @@ You can find a full tutorial how to download and install CAF at [[Get CAF| Get C
 * libcaf_probe_event
 * nexus 
 
-Note: *Although Probes can run without a Nexus, it's quite useless to implement Probes in your application without running a Nexus with a frontend (e.g. [[Cash|Cash]]) after all.*
+Note: *Although Probes can run without a Nexus, it's quite useless to turn on Probes in your application without running a Nexus and a debug-client (e.g. [[Cash|Cash]]) after all.*
 
-### Implement Probes
+### Using Probes
 To use Probes you need to include `caf/all.hpp`, `caf/probe/all.hpp` and `caf/probe_event/all.hpp`. Furthermore you need to initialize the probe with arguments. You are doing this by simply passing argc and argv to given function init, as you can see below.
 
     int main(int argc, char** argv) {
