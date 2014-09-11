@@ -1,8 +1,10 @@
-Runtime Inspection and Configuration for CAF (RIAC) is a part of CAF's [[Debugging Tools]]. It contains the [[probe | RIAC#probe]].
+Runtime Inspection and Configuration for CAF (RIAC) is a library for CAF's [[Debugging Tools]]. It contains:
 * [[Probe | RIAC#probe]]
-* [[Get probe sources & install| RIAC#get-sources--install]]
-* [[Implement probes | RIAC#implement-probes]]
-* [[Start applications with probes | RIAC#start-applications-with-probes]]
+  * [[Get probe sources & install| RIAC#get-sources--install]]
+  * [[Implement probes | RIAC#implement-probes]]
+  * [[Start applications with probes | RIAC#start-applications-with-probes]]
+* Message types which probes, nexus and debug-clients are sending
+* Nexus proxy which is a backend for debug-clients 
 
 ## Probe
 Probes are a part of CAF's [[Debugging Tools]]. Probes are already implemented, you can find a tutorial how to use Probes below.
@@ -19,7 +21,9 @@ To use Probes you need to include `caf/all.hpp` and `caf/riac/all.hpp`. Furtherm
 
     int main(int argc, char** argv) {
       riac::announce_types();
-      riac::init(argc,argv);
+      riac::init_probe(argc,argv);
+
+If you like to parse arguments, you can pass host and port as strings `riac::init_probe(host, port);`.
 
 An example as implementation is given in [riac-demos](https://github.com/actor-framework/riac-demos) as [probed_calculator.cpp](https://github.com/actor-framework/probe-demos/blob/master/src/probed_calculator.cpp).
 
