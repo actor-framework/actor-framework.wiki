@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Get CAF]]
   * [[Configure options]]
 * [[Debugging Tools]]
