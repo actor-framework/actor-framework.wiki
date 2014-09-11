@@ -2,7 +2,7 @@ Welcome to the wiki of the C++ Actor Framework!
 * [[Get CAF]]
   * [[Configure options]]
 * [[Debugging Tools]]
-  * [[riac]]
+  * [[RIAC]]
   * [[Nexus]]
   * [[Cash]]
 * [Coding conventions](https://github.com/actor-framework/actor-framework/blob/master/HACKING.md)
