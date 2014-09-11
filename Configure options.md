@@ -23,6 +23,7 @@ The configure script has a lot of options which help you to customize your build
 * `--build-static` build as static and shared library
 * `--build-static-only` build as static library only
 * `--more-clang-warnings` enables most of Clang's warning flags
+* `--no-compiler-check` disable compiler version check
 
 ### Installation Directories
 * `--preix=PREFIX` installation directory (Default: `/usr/local`)
