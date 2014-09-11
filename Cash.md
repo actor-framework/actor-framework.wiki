@@ -1,5 +1,4 @@
 Cash is a client of CAF's [[Debugging Tools|Debugging Tools]]. It's a shell based on [libedit](http://thrysoee.dk/editline/) and [SASH](https://github.com/Neverlord/sash). 
-
 * [[Get Sources & Install| Cash#get-sources--install]]
 * [[Dependencies| Cash#dependencies]]
 * [[Concept | Cash#concept]]

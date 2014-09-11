@@ -1,3 +1,4 @@
+Here you can find a tutorial how to download and install CAF.
 * [[Get the Source | Get CAF#get-the-sources]]
 * [[Build | Get CAF#build]]
 * [[Install | Get CAF#install]]
