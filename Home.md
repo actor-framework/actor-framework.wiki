@@ -1,5 +1,5 @@
 Welcome to the wiki of the C++ Actor Framework!
-* [[Get Libcaf | Get Libcaf]]
+* [[Get CAF| Get CAF]]
   * [[Configure options | Configure options]]
 * [[Debugging Tools| Debugging Tools]]
   * [[Probe | Probe]]

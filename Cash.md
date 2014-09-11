@@ -1,4 +1,4 @@
-Cash is the frontend of Libcaf's [[Debugging Tools|Debugging Tools]]. It's a shell based on [libedit](http://thrysoee.dk/editline/) and [SASH](https://github.com/Neverlord/sash). 
+Cash is the frontend of CAF's` [[Debugging Tools|Debugging Tools]]. It's a shell based on [libedit](http://thrysoee.dk/editline/) and [SASH](https://github.com/Neverlord/sash). 
 
 * [[Get Sources & Install| Cash#get-sources--install]]
 * [[Dependencies| Cash#dependencies]]
@@ -11,13 +11,13 @@ Cash is the frontend of Libcaf's [[Debugging Tools|Debugging Tools]]. It's a she
 * [[How to use Scripts | Cash#how-to-use-scripts]]
 
 ### Get Sources & Install
-You can find a full tutorial to download and install Libcaf and features at [[Get Libcaf|Get Libcaf]]. Make sure you have all [[dependecies|Cash#dependencies]] and these submodules:
+You can find a full tutorial to download and install CAF at [[Get CAF|Get CAF]]. Make sure you have all [[dependecies|Cash#dependencies]] and these submodules:
 * `libcaf_probe`
 * `libcaf_probe_event`
 * `nexus`
 * `shell`
 
-In case you don't have these, have a look at [[Get Libcaf|Get Libcaf]]. 
+In case you don't have these, have a look at [[Get CAF|Get CAF]]. 
 
 ### Dependencies
 Please download and install:
@@ -31,7 +31,6 @@ Your application is a [[Probe|Probe]] and can be identified by a node-id. This n
 Before you start the shell you need to give it an IP and a port of the [[Nexus|Nexus]]. After successful connection the shell is in global-mode. With the command `change-node <node-id>` you can switch into node-mode. The node-mode allows you to get information about Probes and interact with them.
 
 ### Start Cash
-
 * `./cash --caf-nexus-host=<nexus-ip> --caf-nexus-port=<nexus-port>`
 
 For example we connect to a Nexus running on same device on port 8600:

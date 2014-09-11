@@ -1,9 +1,9 @@
-* [[Get the Source | Get Libcaf#get-the-sources]]
-* [[Build | Get Libcaf#build]]
-* [[Install | Get Libcaf#install]]
+* [[Get the Source | Get CAF#get-the-sources]]
+* [[Build | Get CAF#build]]
+* [[Install | Get CAF#install]]
 
 ### Get the Sources
-Since Libcaf uses submodules a usual `git clone` is only enough if you want to use the **library only**:
+Since CAF uses submodules a usual `git clone` is only enough if you want to use the **library only**:
 * `git clone https://github.com/actor-framework/actor-framework.git`
 
 There are different ways to get the sources. If you want **all submodules and libraries** use:

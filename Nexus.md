@@ -4,13 +4,13 @@ Nexus is a part of CAFs [[Debugging Tools|Debugging Tools]]. It's the middle man
 * [[Start Nexus | Nexus#start-nexus]]
 
 ### Get Sources & Install
-You can find a full tutorial to download and install Libcaf and features at [[Get Libcaf|Get Libcaf]]. Make sure you got these submodules:
+You can find a full tutorial to download and install CAF at [[Get CAF|Get CAF]]. Make sure you got these submodules:
 * libcaf_probe
 * libcaf_probe_event
 * nexus
 * frontend ([[Cash|Cash]])
 
-In case you don't have these have a look in [[Get Libcaf|Get Libcaf]].
+In case you don't have these have a look in [[Get CAF|Get CAF]].
 
 ### Start Nexus
 The nexus is quite easy to start:

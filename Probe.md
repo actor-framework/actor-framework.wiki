@@ -1,11 +1,11 @@
-Probes are a part of Libcafs [[Debugging Tools|Debugging Tools]]. 
+Probes are a part of CAF's [[Debugging Tools|Debugging Tools]]. 
 
 * [[Get Sources & Install| Probe#get-sources--install]]
 * [[Implement Probes | Probe#implement-probes]]
 * [[Start applications with Probes | Probe#start-applications-with-probes]]
 
 ### Get Sources & Install
-You can find a full tutorial how to download and install Libcaf and features at [[Get Libcaf | Get Libcaf]]. Please use the command `sudo make install` to install the libraries. Make sure you got these submodules:
+You can find a full tutorial how to download and install CAF at [[Get CAF| Get CAF]]. Please use the command `sudo make install` to install the libraries. Make sure you got these submodules:
 * libcaf_probe
 * libcaf_probe_event
 * nexus 
