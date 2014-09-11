@@ -4,7 +4,7 @@ The following overview introduces the debugging infrastructure of CAF.
 * Debug-Clients (e.g., [[Cash|Cash]])
 
 ## Probe
-Probes are part of RIAC and introspect running CAF applications.
+[[Probes|RIAC]] are part of [[RIAC|RIAC]] and introspect running CAF applications.
 They are sending information about CPU-usage, RAM-usage, network-interfaces, ingoing and outgoing messages to a [[Nexus]].
 
 ## Nexus
