@@ -11,8 +11,8 @@ Probes are a part of CAF's [[Debugging Tools]]. Probes are already implemented, 
 
 ### Get Sources & Install
 You can find a full tutorial how to download and install CAF under [[Get CAF| Get CAF]]. Please use the command `sudo make install` to install the libraries. Make sure you got these submodules:
-* libcaf_riac
-* nexus 
+* `libcaf_riac`
+* `nexus`
 
 Note: *Although Probes can run without a Nexus, it's quite useless to turn on Probes in your application without running a Nexus and a debug-client (e.g. [[Cash]]).*
 
