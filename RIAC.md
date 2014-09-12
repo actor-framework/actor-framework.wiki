@@ -20,7 +20,7 @@ Note: *Although Probes can run without a Nexus, it's quite useless to turn on Pr
 To use Probes you need to include `caf/all.hpp` and `caf/riac/all.hpp`. Furthermore the probe needs the IP and the port of the nexus. You are doing this by simply passing argc and argv to given function init, as you can see below.
 
     int main(int argc, char** argv) {
-      riac::announce_types();
+      riac::announce_message_types();
       riac::init_probe(argc,argv);
 
 If you like to parse arguments, you can pass host and port as strings `riac::init_probe(host, port);`.
