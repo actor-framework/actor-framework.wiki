@@ -67,7 +67,7 @@ Note: *You need a running [[Nexus|Nexus]] before you can start the shell.*
      4
     $ send 4 @<>+@atom+@i32+@i32('plus', 10, 4)
     $ await-msg
-     ?
+     @<>+@atom+@i32 ( 'result', 14 )
     $ quit
 
 ### Sending Messages
