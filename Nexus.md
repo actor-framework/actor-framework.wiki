@@ -7,7 +7,7 @@ Nexus is a part of CAFs [[Debugging Tools|Debugging Tools]]. It's broker between
 You can find a full tutorial to download and install CAF at [[Get CAF|Get CAF]]. Make sure you got these submodules:
 * `libcaf_riac`
 * `nexus`
-* `debug-client ([[Cash|Cash]])`
+* `debug-client` 
 
 In case you don't have these have a look in [[Get CAF|Get CAF]].
 
