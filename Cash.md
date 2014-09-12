@@ -1,4 +1,4 @@
-Cash is a client of CAF's [[Debugging Tools|Debugging Tools]]. It's a shell based on [libedit](http://thrysoee.dk/editline/) and [SASH](https://github.com/Neverlord/sash). 
+C++ Actor Shell (i.e., Cash) is a client of CAF's [[Debugging Tools|Debugging Tools]]. It's a shell based on [libedit](http://thrysoee.dk/editline/) and [SASH](https://github.com/Neverlord/sash). 
 * [[Get Sources & Install| Cash#get-sources--install]]
 * [[Dependencies| Cash#dependencies]]
 * [[Concept | Cash#concept]]
@@ -11,8 +11,7 @@ Cash is a client of CAF's [[Debugging Tools|Debugging Tools]]. It's a shell base
 
 ### Get Sources & Install
 You can find a full tutorial to download and install CAF at [[Get CAF|Get CAF]]. Make sure you have all [[dependecies|Cash#dependencies]] and these submodules:
-* `libcaf_probe`
-* `libcaf_probe_event`
+* `libcaf_riac`
 * `nexus`
 * `shell`
 
@@ -26,7 +25,7 @@ Note: *Some Linux distributions are shipped with editline. To check if its alrea
 `ldconfig -p | grep -e libedit -e editline`*
 
 ### Concept
-Your application is a [[Probe|Probe]] and can be identified by a node-id. This node-id has the following format: `parent-id@host-id` (e.g. `4234@afafafafafafafafafafafafafafafafafafafaf`).
+Your application is a [[Probe|RIAC#probe]] and can be identified by a node-id. This node-id has the following format: `host-id:process-id` (e.g. `afafafafafafafafafafafafafafafafafafafaf:4242`).
 Before you start the shell you need to give it an IP and a port of the [[Nexus|Nexus]]. After successful connection the shell is in global-mode. With the command `change-node <node-id>` you can switch into node-mode. The node-mode allows you to get information about Probes and interact with them.
 
 ### Start Cash
@@ -62,10 +61,10 @@ Note: *You need a running [[Nexus|Nexus]] before you can start the shell.*
 
 ### Example Session
     $ list-nodes 
-     13787@c5c978f5bc5c7e4975e407bb03c751c9374480d9
-    $ change-node 13787@c5c978f5bc5c7e4975e407bb03c751c9374480d9
+      c5c978f5bc5c7e4975e407bb03c751c9374480d9:1337
+    $ change-node c5c978f5bc5c7e4975e407bb03c751c9374480d9:1337
     $ list-actors
-     ?
+     4
     $ send 4 @<>+@atom+@i32+@i32('plus', 10, 4)
     $ await-msg
      ?
@@ -81,7 +80,7 @@ Example session commands are queued in session.txt. You can run this script with
     session.txt
     -----------------
     list-nodes
-    change-node 13787@c5c978f5bc5c7e4975e407bb03c751c9374480d9
+    change-node c5c978f5bc5c7e4975e407bb03c751c9374480d9:1337
     list-actors
     send 4 @<>+@atom+@i32+@i32('plus', 10, 4)
     await-msg

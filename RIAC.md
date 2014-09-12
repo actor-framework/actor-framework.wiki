@@ -1,7 +1,7 @@
 Runtime Inspection and Configuration for CAF (RIAC) is a library for CAF's [[Debugging Tools]]. It contains:
 * [[Probe | RIAC#probe]]
   * [[Get probe sources & install| RIAC#get-sources--install]]
-  * [[Implement probes | RIAC#implement-probes]]
+  * [[Using probes | RIAC#using-probes]]
   * [[Start applications with probes | RIAC#start-applications-with-probes]]
 * Message types which probes, nexus and debug-clients are sending
 * Nexus proxy which is a backend for debug-clients 

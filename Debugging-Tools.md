@@ -1,10 +1,11 @@
+CAF's Debugging Tools are distributed, applications and libraries. They allow you to interact with actors in your system.
 The following overview introduces the debugging infrastructure of CAF.
 * Runtime Inspection and Configuration: [[RIAC]]
 * Central event broker: [[Nexus]]
-* Debug-Clients (e.g., [[Cash|Cash]])
+* Debug-Clients: [[Cash]]
 
 ## Probe
-[[Probes|RIAC#probe]] are part of [[RIAC|RIAC]] and introspect running CAF applications.
+[[Probes|RIAC#probe]] are part of [[RIAC]] and introspect running CAF applications.
 They are sending information about CPU-usage, RAM-usage, network-interfaces, ingoing and outgoing messages to a [[Nexus]].
 
 ## Nexus
