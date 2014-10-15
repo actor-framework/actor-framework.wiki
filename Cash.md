@@ -8,7 +8,6 @@ C++ Actor Shell (i.e., Cash) is a client of CAF's [[Debugging Tools|Debugging To
 * [[Example Session | Cash#example-session]]
 * [[Sending Messages | Cash#sending-messages]]
 * [[How to use Scripts | Cash#how-to-use-scripts]]
-* [[]]
 
 ### Get Sources & Install
 You can find a full tutorial to download and install CAF at [[Get CAF|Get CAF]]. Make sure you have all [[dependecies|Cash#dependencies]] and these submodules:
@@ -88,6 +87,8 @@ Note: *You need a running [[Nexus|Nexus]] before you can start the shell.*
 ### Sending Messages
 When you switched to a Probe with `change-node` you can send a message to actors running on this Probe.
 To do this, simply use the command `send <actor-id> <message>`. You can get actor-ids with the command `list-actors`.
+
+Please have a look at [libcaf_core/uniform_type_info_map.cpp](https://github.com/actor-framework/actor-framework/blob/master/libcaf_core/src/uniform_type_info_map.cpp) for an overview of messagetypes.
 
 ### How to use Scripts
 Example session commands are queued in session.txt. You can run this script with `./cash --caf-nexus-host=localhost --caf-nexus-port=1337 < session.txt`. 
