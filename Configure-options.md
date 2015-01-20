@@ -26,7 +26,7 @@ The configure script has a lot of options which help you to customize your build
 * `--no-compiler-check` disable compiler version check
 
 ### Installation Directories
-* `--preix=PREFIX` installation directory (Default: `/usr/local`)
+* `--prefix=PREFIX` installation directory (Default: `/usr/local`)
 
 ### Optional Features
 * `--enable-perftools` build with Google perftools
