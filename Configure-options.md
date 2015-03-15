@@ -22,8 +22,9 @@ The configure script has a lot of options which help you to customize your build
 * `--dual-build` build using both gcc and clang
 * `--build-static` build as static and shared library
 * `--build-static-only` build as static library only
-* `--more-clang-warnings` enables most of Clang's warning flags
+* `--more-warnings` enables most of Clang's/GCC's warning flags
 * `--no-compiler-check` disable compiler version check
+* `--warnings-as-errors` enables `-Werror`
 
 ### Installation Directories
 * `--prefix=PREFIX` installation directory (Default: `/usr/local`)
@@ -40,10 +41,9 @@ The configure script has a lot of options which help you to customize your build
 * `--no-unit-tests` build without unit tests
 * `--no-opencl` build without opencl
 * `--no-nexus` build without nexus
-* `--no-shell` build without shell
+* `--no-cash` build without shell (cash)
 * `--no-benchmarks` build without benchmarks
-* `--no-probe` build without probe
-* `--no-probe-event` build without probe-event
+* `--no-riac` build without riac
 
 ### Debugging
 * `--with-runtime-checks` build with requirement checks at runtime
@@ -53,7 +53,12 @@ The configure script has a lot of options which help you to customize your build
  * `INFO`
  * `DEBUG`
  * `TRACE`
+* `--with-address-sanitizer` build with address sanitizer if available
 
 ### Benchmark Suite Options
+* `--with-javac=File` path to java compiler
+* `--with-java=FILE` path to java
 * `--with-scalac=FILE` path to scalac executable
 * `--with-erlc=FILE` path to erlc executable
+* `--with-charmc=FILE` path to charm++ compiler
+* `--with-salsa=FILE` path to salsa compiler
