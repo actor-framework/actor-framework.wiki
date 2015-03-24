@@ -9,10 +9,13 @@ Our progress can be found in the `topic/riot` branch of [CAF](https://github.com
 Here is a little todo list with our progress:
 
 - [x] `libcaf_core`
-  - [ ] enable usage of thread, mutex and condition variable
-  - [ ] port to RIOT native
-  - [ ] port to board (stm32f4discovery)
+  - [x] enable usage of thread, mutex and condition variable
+  - [x] port to RIOT native
+  - [x] port to board (stm32f4discovery)
 - [ ] `libcaf_io'
+  - [ ] implement a transactional interface for actor communication
+  - [ ] multiplexing with the new RIOT network stack
+  - [ ] implement the network stack for CAF (UDP, 6LoWPAN, CoAP)
 - [ ] Get everything merged and ease the usage
   - [ ] CAF side
   - [ ] RIOT side
