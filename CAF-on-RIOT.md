@@ -16,8 +16,8 @@ Here is a little todo list with our progress:
   - [ ] implement a transactional interface for actor communication
   - [ ] multiplexing with the new RIOT network stack
   - [ ] implement the network stack for CAF (UDP, 6LoWPAN, CoAP)
-- [ ] Get everything merged and ease the usage
-  - [ ] CAF side
+- [ ] Get everything merged and ease the usage
+  - [ ] CAF side
   - [ ] RIOT side
 - [ ] do lots of testing
 
