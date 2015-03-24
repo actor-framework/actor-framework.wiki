@@ -1,4 +1,3 @@
-# CAF on RIOT
 
 RIOT is an operating system for embedded devices and is hosted [on GitHub](https://github.com/riot-os/riot) as well. We are currently working to get CAF running on RIOT. There basically two big parts to port, `libcaf_core`and `libcaf_io`.
 
@@ -45,7 +44,9 @@ The toolchain files sets some paths and the compiler (which you may need to chan
 
 ### Usage on RIOT
 
-The RIOT fork includes an example folder with two examples using CAF (`philosophers` and `riot_and_caf`). There are a few flags and paths to set in a Makefile. Some of these will be moved to a better location later, but for now you need to consider the following steps:
+The RIOT fork includes an example folder with two examples using CAF, `philosophers` and `riot_and_caf`. Those should work on the native port as well as the stm32f4discovery.
+
+If you want to build your own application, there are a few flags and paths to set in a Makefile. Some of these will be moved to a more fitting location later. For now you need to consider the following steps:
 
 - The Makefile includes a `CAF_HOME` variable that needs to point to your CAF root directory.
 - `CXXEXFLAGS` flags need to include the following:
