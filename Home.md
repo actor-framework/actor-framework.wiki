@@ -9,6 +9,7 @@ Welcome to the wiki of the C++ Actor Framework!
 * User Manual ([PDF](http://www.actor-framework.org/pdf/manual.pdf), [HTML](http://www.actor-framework.org/manual))
 * [Full Doxygen documentation](http://actor-framework.org/doc/)
 * [[Projects using CAF]]
+* [[CAF on RIOT]]
 
 ### Bug report
 Please report bugs and suggestions in CAF's [issue tracker](https://github.com/actor-framework/actor-framework/issues).
