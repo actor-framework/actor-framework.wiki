@@ -50,7 +50,7 @@ If you want to build your own application, there are a few flags and paths to se
 
 - The Makefile includes a `CAF_HOME` variable that needs to point to your CAF root directory.
 - `CXXEXFLAGS` flags need to include the following:
-  - `-std=c++11
+  - `-std=c++11`
   - `-D__RIOTBUILD_FLAG`
   - `-DCAF_NO_MEM_MANAGEMENT`
 - Include the `libcaf_core`library: `CXXEXTRALIBS += $(CAF_HOME)/build/lib/libcaf_core_static.a`
