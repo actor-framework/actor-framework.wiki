@@ -2,15 +2,19 @@ This module eases the usage of OpenCL with actors. An OpenCL-enabled actor requi
 
 ## Get the Sources
 
+It is easiest to check out all submodules at once.
+
+```
+git clone --recursive https://github.com/actor-framework/actor-framework.git
+```
+
+Alternatively, you can get CAF and the OpenCL submodule only.
+
 ```
 git clone https://github.com/actor-framework/actor-framework.git
 cd actor-framework
 git submodule init libcaf_opencl
 git submodule update libcaf_opencl
-cd libcaf_opencl
-git checkout master
-git pull
-cd ..
 ```
 
 ## First Steps
