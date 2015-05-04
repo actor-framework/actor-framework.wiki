@@ -10,6 +10,7 @@ Welcome to the wiki of the C++ Actor Framework!
 * [Full Doxygen documentation](http://actor-framework.org/doc/)
 * [[Projects using CAF]]
 * [[CAF on RIOT]]
+* [[OpenCL Actors]]
 
 ### Bug report
 Please report bugs and suggestions in CAF's [issue tracker](https://github.com/actor-framework/actor-framework/issues).
