@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Get CAF]]
-  * [[Configure options]]
+  * [[Configure Options]]
+  * [[Using SNocs]]
 * [[Debugging Tools]]
   * [[RIAC]]
   * [[Nexus]]
