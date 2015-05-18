@@ -1,6 +1,8 @@
 Welcome to the wiki of the C++ Actor Framework!
 * [[Get CAF]]
-  * [[Configure options]]
+  * [[Configure Options]]
+  * [[CMake Options]]
+  * [[Using SNocs]]
 * [[Debugging Tools]]
   * [[RIAC]]
   * [[Nexus]]
