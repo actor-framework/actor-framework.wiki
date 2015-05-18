@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Get CAF]]
   * [[Configure Options]]
+  * [[CMake Options]]
   * [[Using SNocs]]
 * [[Debugging Tools]]
   * [[RIAC]]
