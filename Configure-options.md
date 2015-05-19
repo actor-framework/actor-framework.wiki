@@ -25,6 +25,7 @@ The configure script has a lot of options which help you to customize your build
 * `--more-warnings` enables most of Clang's/GCC's warning flags
 * `--no-compiler-check` disable compiler version check
 * `--warnings-as-errors` enables `-Werror`
+* `--with-asio` use Boost.ASIO instead of the native IO backend
 
 ### Installation Directories
 * `--prefix=PREFIX` installation directory (Default: `/usr/local`)
