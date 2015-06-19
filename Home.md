@@ -13,6 +13,7 @@ Welcome to the wiki of the C++ Actor Framework!
 * [[Projects using CAF]]
 * [[CAF on RIOT]]
 * [[OpenCL Actors]]
+* [[Known Issues]]
 
 ### Bug report
 Please report bugs and suggestions in CAF's [issue tracker](https://github.com/actor-framework/actor-framework/issues).
