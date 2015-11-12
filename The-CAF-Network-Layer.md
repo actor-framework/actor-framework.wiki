@@ -17,24 +17,28 @@ Currently not well defined and before considering design options, let's take a l
 * ID/Locator splitting needed with
   * Transparent ID-Locator mapping + updating
   * Mobility-tolerant fault detection and propagation
-* Operational continuity needed with
-  * Mobility-transparent access/transport 
+* Operational continuity during mobility needed with
+  * Mobility-transparent transport access
   * Handover management (i.e., continuity during 'physical' handover)
 
 
 ### Exchangeable Transport Layer
 
-IoT scenarios usually deploy UDP. An exchangeable transport layer makes transition and porting CAF to this environment easier.
+* Currently bound to TCP (utilizes connection management)
+* Deployment-specific adaptation needed with
+  * Compliance to restricted environments (e.g., http-tunneling)
+  * NAT & Firewall traversal
+* Widening application domains of CAF 
+  * IoT scenarios: usually  UDP
+  * Security requirements such as (D)TLS
+  * Performance upscaling -> Datacenter TCP etc.
+  * Scalability in # of peers -> limiting peerwise state  
+  * Transactional message processing ?
 
 
 ### Access Control
 
 Access to BASP messages, i.e., by spanning an actor system to a mobile application, allows participants to kill actors anywhere in the system or spawn new ones. This can be prevented through defined interfaces such as brokers which cuts the whole system into multiple parts.
-
-
-### NAT / Firewall Traversal
-
-Interesting for Internet-wide communication? Example: provider-wide NAT. 
 
 
 ### Stateless Communication
