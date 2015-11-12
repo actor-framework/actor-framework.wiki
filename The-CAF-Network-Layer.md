@@ -45,9 +45,11 @@ Access to BASP messages, i.e., by spanning an actor system to a mobile applicati
  * Currently peer-wise connection state
  * Scalability in # of peers 
    * Limiting peerwise state  
-   * Transactional message processing ?
    * Utilize network layer instead of do-it-yourself networking (BASP currently builds routing tables to relay communication between other nodes)
    * Efficient (reactive ?) peer management
+* Robust communication w.r.t. network failures & intermittent connectivity 
+   * Transactional message processing ?
+
 
 ### Efficiency
 
