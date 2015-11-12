@@ -17,6 +17,9 @@ Currently not well defined and before considering design options, let's take a l
 * ID/Locator splitting needed with
   * Transparent ID-Locator mapping + updating
   * Mobility-tolerant fault detection and propagation
+* Operational continuity needed with
+  * Mobility-transparent access/transport 
+  * Handover management (i.e., continuity during 'physical' handover)
 
 
 ### Exchangeable Transport Layer
