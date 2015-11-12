@@ -46,7 +46,7 @@ Access to BASP messages, i.e., by spanning an actor system to a mobile applicati
  * Scalability in # of peers 
    * Limiting peerwise state  
    * Transactional message processing ?
-   * Utilize network layer instead of do-it-yourself (BASP currently builds routing tables to relay communication between other nodes)
+   * Utilize network layer instead of do-it-yourself networking (BASP currently builds routing tables to relay communication between other nodes)
 
 ### Efficiency
 
