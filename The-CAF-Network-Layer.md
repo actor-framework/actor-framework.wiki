@@ -32,8 +32,7 @@ Currently not well defined and before considering design options, let's take a l
   * IoT scenarios: usually  UDP
   * Security requirements such as (D)TLS
   * Performance upscaling -> Datacenter TCP etc.
-  * Scalability in # of peers -> limiting peerwise state  
-  * Transactional message processing ?
+  
 
 
 ### Access Control
@@ -43,4 +42,14 @@ Access to BASP messages, i.e., by spanning an actor system to a mobile applicati
 
 ### Stateless Communication
 
-BASP currently builds routing tables to relay communication between other nodes.
+ * Currently peer-wise connection state
+ * Scalability in # of peers 
+   * Limiting peerwise state  
+   * Transactional message processing ?
+   * Utilize network layer instead of do-it-yourself (BASP currently builds routing tables to relay communication between other nodes)
+
+### Efficiency
+
+ * Optimize inter-actor network communication
+   * Addressing & meta data
+   * Content organization
