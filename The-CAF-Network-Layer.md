@@ -15,7 +15,7 @@ Currently not well defined and before considering design options, let's take a l
 ### Mobility & Migration
 
 * ID/Locator splitting needed with
-  * Unique actor and node IDs
+  * Unique and persistent actor and node IDs
   * Transparent ID-Locator mapping + updating
   * Mobility-tolerant fault detection and propagation
 * Operational continuity during mobility needed with
@@ -32,7 +32,7 @@ Currently not well defined and before considering design options, let's take a l
 * Widening application domains of CAF 
   * IoT scenarios: usually  UDP
   * Security requirements such as (D)TLS
-  * Performance upscaling -> Datacenter TCP etc.
+  * Performance upscaling such as Datacenter TCP
   
 
 
