@@ -52,6 +52,8 @@ Access to BASP messages, i.e., by spanning an actor system to a mobile applicati
 
 
 ### Efficiency
+ 
+ * Keep access location transparent while sustaining minimal overhead in the local (plain de-referencing), but support end-to-end communication between actors in the global Internet 
 
  * Optimize inter-actor network communication
    * Addressing & meta data
