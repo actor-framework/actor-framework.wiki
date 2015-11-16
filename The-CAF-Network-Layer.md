@@ -15,6 +15,7 @@ Currently not well defined and before considering design options, let's take a l
 ### Mobility & Migration
 
 * ID/Locator splitting needed with
+  * Unique, persistent ID
   * Transparent ID-Locator mapping + updating
   * Mobility-tolerant fault detection and propagation
 * Operational continuity during mobility needed with
