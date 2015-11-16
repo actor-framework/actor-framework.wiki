@@ -39,6 +39,9 @@ Currently not well defined and before considering design options, let's take a l
 
 Access to BASP messages, i.e., by spanning an actor system to a mobile application, allows participants to kill actors anywhere in the system or spawn new ones. This can be prevented through defined interfaces such as brokers which cuts the whole system into multiple parts.
 
+### Flow and Congestion Control
+ * Identify reasonable mechanisms for inter-actor flow and congestion control 
+ * Define corresponding network signaling 
 
 ### Stateless Communication
 
