@@ -52,6 +52,8 @@ Access to BASP messages, i.e., by spanning an actor system to a mobile applicati
    * Efficient (reactive ?) peer management
 * Robust communication w.r.t. network failures & intermittent connectivity 
    * Transactional message processing ?
+ * Scalability in peer size
+   * What are the minimal settings for constrained peers?
 
 
 ### Efficiency
