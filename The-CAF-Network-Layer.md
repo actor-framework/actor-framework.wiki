@@ -15,7 +15,7 @@ Currently not well defined and before considering design options, let's take a l
 ### Mobility & Migration
 
 * ID/Locator splitting needed with
-  * Unique, persistent ID
+  * Unique actor and node IDs
   * Transparent ID-Locator mapping + updating
   * Mobility-tolerant fault detection and propagation
 * Operational continuity during mobility needed with
@@ -55,12 +55,22 @@ Access to BASP messages, i.e., by spanning an actor system to a mobile applicati
    * Transactional message processing ?
  * Scalability in peer size
    * What are the minimal settings for constrained peers?
+ * Reliably detect node failures in reasonable time frame
 
 
 ### Efficiency
  
- * Keep access location transparent while sustaining minimal overhead in the local (plain de-referencing), but support end-to-end communication between actors in the global Internet 
+* Keep access location transparent while sustaining minimal overhead in the local (plain de-referencing), but support end-to-end communication between actors in the global Internet 
 
- * Optimize inter-actor network communication
-   * Addressing & meta data
-   * Content organization
+* Optimize inter-actor network communication
+  * Addressing & meta data
+  * Content organization
+
+## User Experience / Setup Complexity
+
+* Keep setup complexity low for end users
+* Keep core components such as the middleman dependency-free
+  * Extend current policy/module design for middleman
+  * Follow the API for integrating ASIO backends for example
+* Work "out of the box" for small to medium setups such as single-cluster setups
+* Stay true to the "don't pay for what you don't use" philosophy of CAF
