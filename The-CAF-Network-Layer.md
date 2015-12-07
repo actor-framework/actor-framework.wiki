@@ -7,15 +7,17 @@ The binary actor serialization protocol (BASP) currently handles:
 * Remote spawn
 * Message delivery
 
+
 ## Problem Space
 
 Currently not well defined and before considering design options, let's take a look at the problems it should solve.
 
 
-### Mobility & Migration
+### Migration
 
 * ID/Locator splitting needed with
-  * Unique and persistent actor and node IDs
+  * Unique actor and node IDs
+  * Is persistency necessary or desirable?
   * Transparent ID-Locator mapping + updating
   * Mobility-tolerant fault detection and propagation
 * Operational continuity during mobility needed with
@@ -31,40 +33,52 @@ Currently not well defined and before considering design options, let's take a l
   * NAT & Firewall traversal
 * Widening application domains of CAF 
   * IoT scenarios: usually  UDP
-  * Security requirements such as (D)TLS
   * Performance upscaling such as Datacenter TCP
-  
+* Security bindings, such as (D)TLS
 
 
 ### Access Control
 
-Access to BASP messages, i.e., by spanning an actor system to a mobile application, allows participants to kill actors anywhere in the system or spawn new ones. This can be prevented through defined interfaces such as brokers which cuts the whole system into multiple parts.
+Problem: Connecting nodes using `publish` and `remote_actor` allows each system to send BASP messages to the other. This includes messages to spawn and kill actors. There are three cases to consider:
+
+* Trusted network and nodes
+* Untrusted network, trusted nodes
+* Untrusted network and nodes
+
+Approaches:
+
+* Brokers limit communication with untrusted nodes
+* Firewall mechanism to filter messages from remote nodes
+
 
 ### Flow and Congestion Control
- * Identify reasonable mechanisms for inter-actor flow and congestion control 
- * Define corresponding network signaling 
+
+* Identify reasonable mechanisms for inter-actor flow and congestion control 
+* Define corresponding network signaling
+* What does the protocol have to contribute?
+
 
 ### Stateless Communication
 
- * Currently peer-wise connection state
- * Scalability in # of peers 
-   * Limiting peerwise state  
-   * Utilize network layer instead of do-it-yourself networking (BASP currently builds routing tables to relay communication between other nodes)
-   * Efficient (reactive ?) peer management
-* Robust communication w.r.t. network failures & intermittent connectivity 
-   * Transactional message processing ?
- * Scalability in peer size
-   * What are the minimal settings for constrained peers?
- * Reliably detect node failures in reasonable time frame
+* Currently peer-wise connection state
+* Scalability in # of peers 
+  * Limiting peerwise state  
+  * Utilize network layer instead of do-it-yourself networking (BASP currently builds routing tables to relay communication between other nodes)
+  * Efficient (reactive ?) peer management
+  * Robust communication w.r.t. network failures & intermittent connectivity 
+  * Transactional message processing?
+* Scalability in peer size
+  * What are the minimal settings for constrained peers?
+* Reliably detect node failures in reasonable time frame
 
 
 ### Efficiency
  
-* Keep access location transparent while sustaining minimal overhead in the local (plain de-referencing), but support end-to-end communication between actors in the global Internet 
-
+* Keep access location transparent while sustaining minimal overhead in the local (plain de-referencing), but support end-to-end communication between actors in the global Internet
 * Optimize inter-actor network communication
   * Addressing & meta data
   * Content organization
+
 
 ## User Experience / Setup Complexity
 
