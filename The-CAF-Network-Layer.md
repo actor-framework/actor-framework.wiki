@@ -13,21 +13,24 @@ The binary actor serialization protocol (BASP) currently handles:
 Currently not well defined and before considering design options, let's take a look at the problems it should solve.
 
 
-### Migration
+### Identifiers
 
-* ID/Locator splitting needed with
-  * Unique actor and node IDs
-  * Is persistency necessary or desirable?
-  * Transparent ID-Locator mapping + updating
-  * Mobility-tolerant fault detection and propagation
-* Operational continuity during mobility needed with
+* Unique for each actor and node
+* Enough knowledge to send messages
+* Independent of location
+  * Transparent ID to locator mapping and updating
+* Operational continuity during mobility
   * Mobility-transparent transport access
   * Handover management (i.e., continuity during 'physical' handover)
+  * Mobility-tolerant fault detection and propagation
+* Persistency after restart necessary or desirable?
 
 
-### Exchangeable Transport Layer
+### Transport Layer
 
-* Currently bound to TCP (utilizes connection management)
+* Currently bound to TCP
+  * Depends on reliability
+  * Utilizes connection management
 * Deployment-specific adaptation needed with
   * Compliance to restricted environments (e.g., http-tunneling)
   * NAT & Firewall traversal
@@ -39,16 +42,26 @@ Currently not well defined and before considering design options, let's take a l
 
 ### Access Control
 
-Problem: Connecting nodes using `publish` and `remote_actor` allows each system to send BASP messages to the other. This includes messages to spawn and kill actors. There are three cases to consider:
+* Problem: Connecting nodes using `publish` and `remote_actor` allows the exchange of BASP messages, such as messages to spawn and kill actors. There are three cases to consider:
+  * Trusted network and nodes
+  * Untrusted network, trusted nodes
+  * Untrusted network and nodes
+* Limit access of (some) connected nodes (firewalling, brokers, ...)
 
-* Trusted network and nodes
-* Untrusted network, trusted nodes
-* Untrusted network and nodes
 
-Approaches:
+### Stateless Communication
 
-* Brokers limit communication with untrusted nodes
-* Firewall mechanism to filter messages from remote nodes
+* Currently peer-wise connection state
+* Scalability in number of peers 
+  * Limiting peerwise state  
+  * Utilize network layer instead of do-it-yourself networking
+    * BASP currently builds routing tables to relay communication between other nodes
+  * Efficient (reactive ?) peer management
+  * Robust communication w.r.t. network failures & intermittent connectivity 
+  * Transactional message processing?
+* Scalability in peer size
+  * What are the minimal settings for constrained peers?
+* Reliably detect node failures in reasonable time frame
 
 
 ### Flow and Congestion Control
@@ -58,33 +71,21 @@ Approaches:
 * What does the protocol have to contribute?
 
 
-### Stateless Communication
-
-* Currently peer-wise connection state
-* Scalability in # of peers 
-  * Limiting peerwise state  
-  * Utilize network layer instead of do-it-yourself networking (BASP currently builds routing tables to relay communication between other nodes)
-  * Efficient (reactive ?) peer management
-  * Robust communication w.r.t. network failures & intermittent connectivity 
-  * Transactional message processing?
-* Scalability in peer size
-  * What are the minimal settings for constrained peers?
-* Reliably detect node failures in reasonable time frame
-
-
 ### Efficiency
  
-* Keep access location transparent while sustaining minimal overhead in the local (plain de-referencing), but support end-to-end communication between actors in the global Internet
+* Keep access location transparent 
+  * Minimal overhead in the local (plain de-referencing)
+  * Support end-to-end communication between actors in the global Internet
 * Optimize inter-actor network communication
   * Addressing & meta data
   * Content organization
 
 
-## User Experience / Setup Complexity
+## Usability
 
 * Keep setup complexity low for end users
 * Keep core components such as the middleman dependency-free
-  * Extend current policy/module design for middleman
+  * Extend current policy / module design for middleman
   * Follow the API for integrating ASIO backends for example
 * Work "out of the box" for small to medium setups such as single-cluster setups
 * Stay true to the "don't pay for what you don't use" philosophy of CAF
