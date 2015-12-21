@@ -42,7 +42,8 @@ Currently not well defined and before considering design options, let's take a l
 
 ### Access Control
 
-* Problem: Connecting nodes using `publish` and `remote_actor` allows the exchange of BASP messages, such as messages to spawn and kill actors. There are three cases to consider:
+* Connecting nodes using `publish` and `remote_actor` allows the exchange management messages and can be used to spawn or kill actors
+* Three scenarios depending of network and node ownership
   * Trusted network and nodes
   * Untrusted network, trusted nodes
   * Untrusted network and nodes
