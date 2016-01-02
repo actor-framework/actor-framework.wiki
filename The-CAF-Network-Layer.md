@@ -42,12 +42,12 @@ Currently not well defined and before considering design options, let's take a l
 
 ### Access Control
 
-* Connecting nodes using `publish` and `remote_actor` allows the exchange management messages and can be used to spawn or kill actors
+* Connecting nodes using `publish` and `remote_actor` allows to exchange management messages that can be used to spawn or kill actors
 * Three scenarios depending of network and node ownership
   * Trusted network and nodes
   * Untrusted network, trusted nodes
   * Untrusted network and nodes
-* Limit access of (some) connected nodes (firewalling, brokers, ...)
+* Restrict access of certain nodes (firewalling, brokers, ...)
 
 
 ### Stateless Communication
