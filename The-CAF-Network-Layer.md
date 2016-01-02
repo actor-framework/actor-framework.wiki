@@ -25,6 +25,13 @@ Currently not well defined and before considering design options, let's take a l
   * Mobility-tolerant fault detection and propagation
 * Persistency after restart necessary or desirable?
 
+### Routing & Forwarding
+
+* What is the appropriate reachability model between actors?
+  * Separate look-up (contact) procedures feasible between actors (incl. overhead)?
+* Routing tables versus node mapping tables?
+* If application-layer forwarding, how shall this behave? 
+  * Information needed for debugging?
 
 ### Transport Layer
 
@@ -53,6 +60,8 @@ Currently not well defined and before considering design options, let's take a l
 ### Stateless Communication
 
 * Currently peer-wise connection state
+  * Stateful session for remote actors (actor proxy per node)
+  * Stateful transport connections
 * Scalability in number of peers 
   * Limiting peerwise state  
   * Utilize network layer instead of do-it-yourself networking
@@ -69,7 +78,7 @@ Currently not well defined and before considering design options, let's take a l
 
 * Identify reasonable mechanisms for inter-actor flow and congestion control 
 * Define corresponding network signaling
-* What does the protocol have to contribute?
+* What does the BASPng protocol need to contribute?
 
 
 ### Efficiency
@@ -81,8 +90,11 @@ Currently not well defined and before considering design options, let's take a l
   * Addressing & meta data
   * Content organization
 
+### Design & Deployment Guideline
 
-## Usability
+* What shall be configurable, what is better implemented? 
+
+### Usability
 
 * Keep setup complexity low for end users
 * Keep core components such as the middleman dependency-free
