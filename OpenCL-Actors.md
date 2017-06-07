@@ -41,4 +41,4 @@ If you run into problems or have experience with GPUs of different vendors, feel
 
 ## Examples
 
-There are two [examples](https://github.com/actor-framework/opencl/tree/master/examples) included in the module. Both perform simple matrix multiplication.
+There are three [examples](https://github.com/actor-framework/opencl/tree/master/examples) included in the module. Two perform simple matrix multiplications, one is an exclusive scan composed of three OpenCL actors.
