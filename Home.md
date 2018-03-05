@@ -14,6 +14,7 @@ Welcome to the wiki of the C++ Actor Framework!
 * [[CAF on RIOT]]
 * [[OpenCL Actors]]
 * [[Known Issues]]
+* [[Build CAF with OpenSSL on MacOS]]
 
 ### Bug report
 Please report bugs and suggestions in CAF's [issue tracker](https://github.com/actor-framework/actor-framework/issues).
